@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>KUBERA — page not found</title>
+<script>
+(function () {
+  var path = location.pathname.toLowerCase().replace(/\/{2,}/g, '/');
+  var base = '/kubera-claude-academy/';
+  var school = base + 'ai-start/';
+  var target = null;
+  if (/^\/(?:ai-start|aistart|ai_start)(?:\/|$)/.test(path)) {
+    target = school;
+  } else if (/^\/kubera-claude-academy(?:\/|$)/.test(path)) {
+    var rest = path.slice('/kubera-claude-academy'.length).replace(/^\/+/, '');
+    target = /^(?:ai-start|aistart|ai_start)(?:\/|$)/.test(rest) ? school : base;
+  }
+  if (target) location.replace(target + location.search + location.hash);
+})();
+</script>
+<style>
+body { font: 16px/1.5 system-ui, sans-serif; margin: 0; padding: 32px 16px; color: #1a1a1a; background: #fff; }
+main { max-width: 560px; margin: auto; }
+a { color: #0b57d0; }
+@media (prefers-color-scheme: dark) { body { color: #eee; background: #121212; } a { color: #8ab4f8; } }
+</style>
+</head>
+<body>
+<main>
+  <h1>Looking for KUBERA Academy?</h1>
+  <p>This address is unavailable. Choose a working link:</p>
+  <ul>
+    <li><a href="https://kubera-lab.github.io/kubera-claude-academy/ai-start/">KUBERA AI START — free AI course</a></li>
+    <li><a href="https://kubera-lab.github.io/kubera-claude-academy/">KUBERA Academy — all courses</a></li>
+  </ul>
+</main>
+</body>
+</html>
